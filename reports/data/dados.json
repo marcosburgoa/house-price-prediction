@@ -1,0 +1,81 @@
+{
+ "n": 12000,
+ "ausentes": {
+  "idade_anos": 0.04575,
+  "andar": 0.3060833333333333,
+  "condominio_rs": 0.3060833333333333
+ },
+ "por_nivel": [
+  {
+   "nivel": 1,
+   "imoveis": 2187,
+   "preco_mediano": 474000.0,
+   "preco_m2_mediano": 4935.718278367803,
+   "casas": 0.4476451760402378
+  },
+  {
+   "nivel": 2,
+   "imoveis": 2872,
+   "preco_mediano": 680000.0,
+   "preco_m2_mediano": 7475.394652061856,
+   "casas": 0.3854456824512535
+  },
+  {
+   "nivel": 3,
+   "imoveis": 2917,
+   "preco_mediano": 951000.0,
+   "preco_m2_mediano": 11113.5611907387,
+   "casas": 0.29379499485773053
+  },
+  {
+   "nivel": 4,
+   "imoveis": 2392,
+   "preco_mediano": 1156000.0,
+   "preco_m2_mediano": 14579.754917104314,
+   "casas": 0.21153846153846154
+  },
+  {
+   "nivel": 5,
+   "imoveis": 1632,
+   "preco_mediano": 1182000.0,
+   "preco_m2_mediano": 15544.558097951183,
+   "casas": 0.13725490196078433
+  }
+ ],
+ "preco_mediano": 845500.0,
+ "preco_mediano_tipo": {
+  "apartamento": 766000.0,
+  "casa": 1075000.0
+ },
+ "dicionario": {
+  "distrito": "Distrito (30 rótulos, agrupados em 5 níveis de preço)",
+  "tipo": "apartamento ou casa",
+  "area_m2": "Área útil em m²",
+  "quartos": "Número de quartos",
+  "banheiros": "Número de banheiros",
+  "vagas": "Vagas de garagem",
+  "idade_anos": "Idade do imóvel em anos (~5% ausente)",
+  "andar": "Andar (só apartamentos; ausente em casas)",
+  "condominio_rs": "Condomínio mensal em R$ (só apartamentos; ausente em casas)",
+  "metro_km": "Distância ao metrô em km",
+  "reformado": "1 se foi reformado (só imóveis com mais de 15 anos)",
+  "preco": "Preço de venda em R$ (alvo)"
+ },
+ "premissas": {
+  "preco_m2_nivel": {
+   "1": 6000,
+   "2": 9000,
+   "3": 12000,
+   "4": 15000,
+   "5": 18000
+  },
+  "vaga": 0.04,
+  "banheiro": 0.03,
+  "idade": 0.008,
+  "reforma": 1.06,
+  "andar": 0.004,
+  "metro": 0.05,
+  "casa": 0.95,
+  "ruido": 0.12
+ }
+}

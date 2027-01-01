@@ -1,0 +1,97 @@
+{
+ "importancia": [
+  {
+   "conceito": "Localização",
+   "perda_media": 0.2594267246124627,
+   "perda_dp": 0.006315855830627176,
+   "parcela": 0.42257583016695016
+  },
+  {
+   "conceito": "Tamanho",
+   "perda_media": 0.2515968749389469,
+   "perda_dp": 0.002139511951360754,
+   "parcela": 0.40982191967137194
+  },
+  {
+   "conceito": "Conforto",
+   "perda_media": 0.06667623494736272,
+   "perda_dp": 0.004141551548295273,
+   "parcela": 0.10860779812634179
+  },
+  {
+   "conceito": "Estado do imóvel",
+   "perda_media": 0.03621353898137212,
+   "perda_dp": 0.002891648396907729,
+   "parcela": 0.058987624814661785
+  },
+  {
+   "conceito": "Tipo (casa ou apartamento)",
+   "perda_media": 4.1913506908741734e-06,
+   "perda_dp": 0.00022058374867874899,
+   "parcela": 6.82722067421071e-06
+  }
+ ],
+ "efeitos": [
+  {
+   "efeito": "+1 vaga",
+   "verdadeiro": 0.03759144091688122,
+   "gradient_boosting": 0.04097336542640858,
+   "regressao_linear": 0.03522823966896671
+  },
+  {
+   "efeito": "+1 banheiro",
+   "verdadeiro": 0.028930205788230464,
+   "gradient_boosting": 0.023401357203728854,
+   "regressao_linear": 0.026440822550382197
+  },
+  {
+   "efeito": "+10 m²",
+   "verdadeiro": 0.11479726973772875,
+   "gradient_boosting": 0.09045665771752193,
+   "regressao_linear": 0.06028519887771009
+  },
+  {
+   "efeito": "+1 km do metrô",
+   "verdadeiro": -0.04639155596549556,
+   "gradient_boosting": -0.04498222524460658,
+   "regressao_linear": -0.034685526699896524
+  }
+ ],
+ "dependencia_area": [
+  {
+   "area_m2": 30,
+   "preco_medio": 502431.49901557626,
+   "preco_por_m2": 16747.716633852542
+  },
+  {
+   "area_m2": 50,
+   "preco_medio": 591843.5336436116,
+   "preco_por_m2": 11836.870672872232
+  },
+  {
+   "area_m2": 70,
+   "preco_medio": 746232.1159103711,
+   "preco_por_m2": 10660.458798719586
+  },
+  {
+   "area_m2": 100,
+   "preco_medio": 955225.2207844038,
+   "preco_por_m2": 9552.252207844038
+  },
+  {
+   "area_m2": 140,
+   "preco_medio": 1210470.5605528972,
+   "preco_por_m2": 8646.218289663551
+  },
+  {
+   "area_m2": 200,
+   "preco_medio": 1550441.5377936903,
+   "preco_por_m2": 7752.207688968451
+  },
+  {
+   "area_m2": 300,
+   "preco_medio": 2214986.220916325,
+   "preco_por_m2": 7383.287403054417
+  }
+ ]
+}
