@@ -1,0 +1,116 @@
+{
+ "conformal": {
+  "Conformal|0.8": {
+   "cobertura": 0.8258333333333333,
+   "largura_mediana": 0.3920368243271788
+  },
+  "Conformal|0.9": {
+   "cobertura": 0.915,
+   "largura_mediana": 0.5291065282527625
+  },
+  "Conformal por faixa de preço|0.8": {
+   "cobertura": 0.82875,
+   "largura_mediana": 0.40330587346864244
+  },
+  "Conformal por faixa de preço|0.9": {
+   "cobertura": 0.91375,
+   "largura_mediana": 0.5291065282527625
+  }
+ },
+ "quantilica": {
+  "cobertura": 0.7404166666666666,
+  "largura_mediana": 0.39125093610135564
+ },
+ "segmentos": {
+  "nivel": [
+   {
+    "nivel": 1,
+    "imoveis": 438,
+    "cobertura": 0.821917808219178,
+    "erro_mediano": 0.10177721433282474
+   },
+   {
+    "nivel": 2,
+    "imoveis": 574,
+    "cobertura": 0.8327526132404182,
+    "erro_mediano": 0.09751843353178896
+   },
+   {
+    "nivel": 3,
+    "imoveis": 584,
+    "cobertura": 0.8407534246575342,
+    "erro_mediano": 0.09166904061048092
+   },
+   {
+    "nivel": 4,
+    "imoveis": 478,
+    "cobertura": 0.8242677824267782,
+    "erro_mediano": 0.09026530977689208
+   },
+   {
+    "nivel": 5,
+    "imoveis": 326,
+    "cobertura": 0.8159509202453987,
+    "erro_mediano": 0.09913843100665906
+   }
+  ],
+  "tipo": [
+   {
+    "tipo": "apartamento",
+    "imoveis": 1640,
+    "cobertura": 0.8292682926829268,
+    "erro_mediano": 0.09697860160411476
+   },
+   {
+    "tipo": "casa",
+    "imoveis": 760,
+    "cobertura": 0.8276315789473684,
+    "erro_mediano": 0.08920412308398859
+   }
+  ],
+  "faixa_preco": [
+   {
+    "faixa_preco": "1º quartil (mais barato)",
+    "imoveis": 601,
+    "cobertura": 0.826955074875208,
+    "erro_mediano": 0.10302564493863789
+   },
+   {
+    "faixa_preco": "2º",
+    "imoveis": 600,
+    "cobertura": 0.875,
+    "erro_mediano": 0.08913853760893414
+   },
+   {
+    "faixa_preco": "3º",
+    "imoveis": 599,
+    "cobertura": 0.8263772954924875,
+    "erro_mediano": 0.09151941677745165
+   },
+   {
+    "faixa_preco": "4º (mais caro)",
+    "imoveis": 600,
+    "cobertura": 0.7866666666666666,
+    "erro_mediano": 0.09962392389274397
+   }
+  ],
+  "luxo": [
+   {
+    "luxo": 0,
+    "imoveis": 2336,
+    "cobertura": 0.8454623287671232,
+    "erro_mediano": 0.09312219540687716
+   },
+   {
+    "luxo": 1,
+    "imoveis": 64,
+    "cobertura": 0.21875,
+    "erro_mediano": 0.36648147184068813
+   }
+  ]
+ },
+ "cobertura_80": 0.82875,
+ "cobertura_90": 0.91375,
+ "largura_80": 0.40330587346864244,
+ "largura_90": 0.5291065282527625
+}
