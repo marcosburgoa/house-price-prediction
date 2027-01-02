@@ -28,6 +28,8 @@ Modelo de regressão que estima o preço de imóveis a partir das suas caracter�
 | Regressão linear | 11,0% | 29,0% |
 | **Gradient Boosting ajustado** | **9,5%** | **24,4%** |
 
+Como ler: o erro percentual mediano é o erro típico, e quanto menor, melhor. "Erro em 9 de cada 10 imóveis" é o limite que 90% das previsões não ultrapassam. Termos explicados em [`docs/GLOSSARIO.md`](docs/GLOSSARIO.md).
+
 - O modelo final reduz em **25%** o erro da referência. Como o ruído simulado no preço é de 12%, o erro típico de 9,5% está perto do piso possível.
 - **Faixa de 80%:** contém o preço real em **82,9%** dos imóveis (faixa de 90%: 91,4%). A regressão quantílica, testada para comparação, cobre só 74%.
 - **O que pesa:** localização (42%) e tamanho (41%) respondem por cerca de 83% da importância; conforto, 11%; estado do imóvel, 6%.
@@ -60,6 +62,16 @@ main.py
 ## Desenvolvimento orientado a especificação
 
 Requisitos, design e tarefas em `docs/specs/` foram escritos e aprovados antes do código; as decisões tomadas durante a execução estão em `docs/specs/decisoes.md`.
+
+## Para fixar
+
+- Cinco lições do projeto: [`docs/APRENDIZADOS.md`](docs/APRENDIZADOS.md).
+- Testes para ler como exemplo (os nomes são frases): `tests/test_modelagem.py::test_preprocessador_aprende_so_no_treino` e `tests/test_modelagem.py::test_teste_nao_altera_o_modelo`.
+
+## Privacidade
+
+- A base bruta nunca entra no repositório; os dados são gerados por código ou ficam fora do Git.
+- Regra de rotina nos cinco projetos: dados brutos e arquivos tratados nunca vão para o Git (o `.gitignore` é o mesmo em todos), e só tabelas agregadas, sem grupos pequenos, são publicadas.
 
 ## Limitações
 
